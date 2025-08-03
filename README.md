@@ -1,8 +1,9 @@
-# Welcome to your Multi-Theme Switcher project
+# Multi Theme Shift Palette 🎨
 
-## Project info
+A React + Vite project using TypeScript, Tailwind CSS, and shadcn/ui.
 
-**URL**: https://lovable.dev/projects/5683b475-354c-4a6d-a835-bf4c548f28c2
+🔗 **Live Demo**: [https://multi-theme-shift-palette.vercel.app](https://multi-theme-shift-palette.vercel.app)
+
 
 If you want to work locally using your own IDE, you can clone this repo and push changes..
 
