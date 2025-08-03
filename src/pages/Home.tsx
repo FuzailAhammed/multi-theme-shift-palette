@@ -30,6 +30,24 @@ const Home: React.FC = () => {
     }
   };
 
+  const getHeroTextClasses = () => {
+    switch (theme) {
+      case 'theme3':
+        return 'text-white';
+      default:
+        return 'text-foreground';
+    }
+  };
+
+  const getHeroSubtextClasses = () => {
+    switch (theme) {
+      case 'theme3':
+        return 'text-white/80';
+      default:
+        return 'text-muted-foreground';
+    }
+  };
+
   if (loading) {
     return (
       <div className="flex items-center justify-center min-h-[60vh]">
@@ -60,13 +78,13 @@ const Home: React.FC = () => {
       <section className={`${getHeroClasses()} rounded-xl p-8 md:p-12 text-center`}>
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center justify-center mb-6">
-            <Sparkles className="h-8 w-8 text-primary mr-3" />
-            <h1 className="font-heading text-4xl md:text-6xl font-bold text-foreground">
+            <Sparkles className={`h-8 w-8 mr-3 ${theme === 'theme3' ? 'text-white' : 'text-primary'}`} />
+            <h1 className={`font-heading text-4xl md:text-6xl font-bold ${getHeroTextClasses()}`}>
               Welcome to ThemeShift
             </h1>
           </div>
           
-          <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
+          <p className={`text-lg md:text-xl mb-8 max-w-2xl mx-auto ${getHeroSubtextClasses()}`}>
             Experience the power of dynamic theming with our multi-theme application. 
             Switch between minimalist, elegant, and colorful designs seamlessly.
           </p>
