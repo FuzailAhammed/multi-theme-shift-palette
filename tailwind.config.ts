@@ -18,6 +18,13 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				'sans': ['Inter', 'sans-serif'],
+				'serif': ['Playfair Display', 'serif'],
+				'playful': ['Pacifico', 'cursive'],
+				'theme': ['var(--font-family)'],
+				'heading': ['var(--font-heading)'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -63,6 +70,16 @@ export default {
 					ring: 'hsl(var(--sidebar-ring))'
 				}
 			},
+			spacing: {
+				'header': 'var(--header-height)',
+				'content': 'var(--content-padding)',
+				'card': 'var(--card-padding)',
+			},
+			backgroundImage: {
+				'gradient-primary': 'var(--gradient-primary, linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent))))',
+				'gradient-secondary': 'var(--gradient-secondary, linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--muted))))',
+				'gradient-accent': 'var(--gradient-accent, linear-gradient(135deg, hsl(var(--accent)), hsl(var(--primary))))',
+			},
 			borderRadius: {
 				lg: 'var(--radius)',
 				md: 'calc(var(--radius) - 2px)',
@@ -84,11 +101,37 @@ export default {
 					to: {
 						height: '0'
 					}
+				},
+				'theme-switch': {
+					'0%': {
+						opacity: '0.8',
+						transform: 'scale(0.98)'
+					},
+					'50%': {
+						opacity: '0.9',
+						transform: 'scale(1.01)'
+					},
+					'100%': {
+						opacity: '1',
+						transform: 'scale(1)'
+					}
+				},
+				'fade-in': {
+					'0%': {
+						opacity: '0',
+						transform: 'translateY(10px)'
+					},
+					'100%': {
+						opacity: '1',
+						transform: 'translateY(0)'
+					}
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				'theme-switch': 'theme-switch 0.5s ease-out',
+				'fade-in': 'fade-in 0.3s ease-out'
 			}
 		}
 	},
